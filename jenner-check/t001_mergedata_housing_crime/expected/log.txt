@@ -1,0 +1,31 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library TEMP assigned path=./work.
+NOTE: DATA temp.housing
+
+NOTE: Processing inline DATALINES (9 lines)
+
+NOTE: Read 9 rows from DATALINES.
+NOTE: Wrote temp.housing (9 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA temp.crime
+
+NOTE: Processing inline DATALINES (18 lines)
+
+NOTE: Read 18 rows from DATALINES.
+NOTE: Wrote temp.crime (18 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table temp.finalData created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table temp.finalData created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=temp.finalData
+
+NOTE: PROC PRINT completed: 9 observations printed, 5 variables

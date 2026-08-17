@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_mergedata_housing_crime",
+  "source_file": "Code/mergeData.sas",
+  "source_blob_sha": "ba142a03c4cb305682575400fb0c61de8ea289e9",
+  "source_commit": "f80e32b238a460efe22c92c34cfb78985995b1b7",
+  "notes": "Original script PROC IMPORTs the author's Raw Data/London Housing.csv and the Kaggle 'London Crime' dataset (not shipped in repo, referenced in README), then PROC SQL-joins on borough/year/month and sums crime value per borough+date. Replaced the two PROC IMPORT + hardcoded Windows LIBNAME/paths with inline DATA step datalines: 9 housing rows taken verbatim from the repo's own Raw Data/London Housing.csv (Barking and Dagenham, Camden, Croydon, Jan-Mar 2015), and 18 matching crime rows built to the Kaggle schema (lsoa_code, borough, major_category, minor_category, value, year, month) the script's SQL join expects. The PROC SQL join/aggregation logic is unchanged from the original. Final PROC EXPORT to a hardcoded CSV path swapped for PROC PRINT so the bundle's output is visible in the captured run."
+}

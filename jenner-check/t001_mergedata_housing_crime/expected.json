@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T21:35:00Z",
+  "_captured_run_id": "r_1617fffba28e45bdb7a4b5ad127546d1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote temp.housing (9 rows, 4 columns).",
+    "NOTE: Wrote temp.crime (18 rows, 6 columns).",
+    "NOTE: Table temp.finalData created.",
+    "NOTE: PROC PRINT completed: 9 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

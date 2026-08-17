@@ -1,0 +1,13 @@
+
+  Obs               borough        date  average_price  houses_sold  totalCrime
+-----  --------------------  ----------  -------------  -----------  ----------
+    1  Barking and Dagenham  2015-01-01         220070          204          32
+    2  Barking and Dagenham  2015-02-01         222919          184          13
+    3  Barking and Dagenham  2015-03-01         222417          183          24
+    4  Camden                2015-01-01         769724          181          55
+    5  Camden                2015-02-01         769171          153          28
+    6  Camden                2015-03-01         756915          224          28
+    7  Croydon               2015-01-01         288819          403          45
+    8  Croydon               2015-02-01         290155          412          23
+    9  Croydon               2015-03-01         292750          479          30
+
